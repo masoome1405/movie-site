@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Movie Finder</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  
+  <section class="banner">
+
+    <img
+      id="banner-image"
+      class="banner__image"
+      src="images/dune-banner.jpg"
+      alt="Dune: Part Two"
+    />
+
+    
+    <header class="header">
+      <div class="container header__content">
+
+        <a href="#" class="header__logo">
+          <img src="./images/IMDB logo.svg" alt="IMDb logo" />
+        </a>
+
+        <div class="header__search">
+
+          <input
+            type="text"
+            id="search-input"
+            class="header__search-input"
+            placeholder="Search IMDb"
+            aria-label="Search movies"
+          />
+
+          <button
+            type="button"
+            class="header__search-button"
+            aria-label="Search"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+        </div>
+
+        <button type="button" class="header__genre-button">
+          <span>Genres</span>
+          <i class="fa-solid fa-caret-down"></i>
+        </button>
+
+      </div>
+    </header>
+
+    <div id="banner-content" class="banner__content">
+
+      <div class="container">
+
+        <h1 class="banner__title">Dune: Part Two</h1>
+
+        <div class="banner__genres">
+          <span class="banner__genre">Action</span>
+          <span class="banner__genre">Adventure</span>
+          <span class="banner__genre">Drama</span>
+        </div>
+
+        <p class="banner__description">
+          Paul Atreides unites with Chani and the Fremen while seeking revenge
+          against the conspirators who destroyed his family.
+        </p>
+
+        <p class="banner__status">In theaters</p>
+
+      </div>
+    </div>
+
+    <div class="banner__dots" aria-hidden="true">
+
+      <span class="banner__dot banner__dot--active"></span>
+      <span class="banner__dot"></span>
+      <span class="banner__dot"></span>
+      <span class="banner__dot"></span>
+      <span class="banner__dot"></span>
+
+    </div>
+
+  </section>
+
+  <main class="movies">
+
+    <div class="container">
+
+      <section class="movies__section" aria-label="Popular Movies">
+
+        <div id="movies-grid" class="movies__grid">
+
+          <article class="movie-card">
+
+            <div class="movie-card__poster">
+
+              <img
+                src="https://image.tmdb.org/t/p/w500/34m2tygAYBGqA9MXKhRDtzYd4MR.jpg"
+                alt="The Wolf of Wall Street"
+                loading="lazy"
+              />
+
+            </div>
+
+            <div class="movie-card__info">
+
+              <h2 class="movie-card__title">
+                The Wolf of Wall Street
+              </h2>
+
+              <p class="movie-card__genres">
+                Crime / Comedy
+              </p>
+
+              <div class="movie-card__footer">
+
+                <div class="movie-card__rating">
+                  <i class="fa-solid fa-star"></i>
+                  <span>8.2</span>
+                </div>
+
+                <button type="button" class="movie-card__button">
+                  View Info
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+      </section>
+
+      <nav id="pagination" class="pagination" aria-label="Pagination">
+
+        <button
+          type="button"
+          class="pagination__button"
+          disabled
+          aria-label="Previous"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <button
+          type="button"
+          class="pagination__button pagination__button--active"
+        >
+          1
+        </button>
+
+        <button type="button" class="pagination__button">2</button>
+        <button type="button" class="pagination__button">3</button>
+
+        <button
+          type="button"
+          class="pagination__button"
+          aria-label="Next"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+      </nav>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+
+    <div class="container">
+      <p class="footer__text">© 2025 by Karyar Studio</p>
+    </div>
+
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
